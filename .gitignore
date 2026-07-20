@@ -1,0 +1,6 @@
+*.env
+
+*.qodo
+
+__pycache__/
+
